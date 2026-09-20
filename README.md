@@ -37,13 +37,10 @@ flowchart LR
 
 ## 最简使用方式
 
-准备已接入 DeepSeek API 的 Claude Code。首次下载后，先让本机 AI 根据实际路径初始化本地状态并完成必要适配，再在项目根目录运行：
+准备已接入 DeepSeek API 的 Claude Code，在 Codex 中打开本项目工作区，然后告诉 Codex：
 
-```powershell
-python "2-解题/自动化/worker.py"
-```
+> 继续任务，由你打开 Claude Code 并启动执行器。
 
-执行器会打开可见的 Claude 交互界面；Codex 负责派发和验收任务，用户也可直接在该界面输入调整要求。
+Codex 会在项目工作区打开可见的 Claude 交互界面、启动执行器并负责后续任务派发与验收。用户可同时查看 Codex 与 Claude 两个窗口，并随时调整任一方的工作方向。
 
-执行器按照作者本机 Windows 环境编写，Claude Code 路径、工作区或会话启动方式可能需要调整。复现者可让自己的 AI 根据本机环境修改相关配置。仓库不包含 API 密钥、个人会话和运行状态。
-
+首次下载或本机路径不同时，直接让 Codex 或本机 AI 根据实际环境完成必要适配即可。仓库不包含 API 密钥、个人会话和运行状态。
