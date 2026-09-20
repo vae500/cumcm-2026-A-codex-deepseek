@@ -1,0 +1,25 @@
+# Python / Node
+**/__pycache__/
+*.py[cod]
+.venv/
+**/node_modules/
+
+# Editors and temporary files
+.vscode/
+.idea/
+~$*
+*.tmp
+
+# Local automation runtime
+/2-解题/自动化/state.json
+/2-解题/自动化/worker.lock
+/2-解题/自动化/STOP
+/2-解题/自动化/PAUSE
+/2-解题/自动化/logs/
+/2-解题/自动化/queue/*
+!/2-解题/自动化/queue/.gitkeep
+/2-解题/自动化/results/*
+!/2-解题/自动化/results/.gitkeep
+/2-解题/自动化/状态/*
+!/2-解题/自动化/状态/.gitkeep
+

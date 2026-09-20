@@ -1,0 +1,214 @@
+{
+  "说明": "交付物 SHA256 登记；before 为本阶段改动前，after 为改动后",
+  "before": {
+    "时间": "2026-09-17T19:55:42.226128+08:00",
+    "哈希": {
+      "结果/问题1/result1_raw.npz": "ac9f5531895b3a35dcdf90e257573deb09ac596ee3afb257b4ac08feaed690d6",
+      "结果/问题1/表1_温度.json": "d83cfb375304f6833cfba82c83e178599f48bcd611c35af7d3628d4fb90a761b",
+      "结果/问题1/表2_水分浓度.json": "fb3bc4070447b9745c272db99b6a1d853983180e40d7f899952029c854925cc8",
+      "结果/问题1/摘要.json": "43745c88f41eb8a73bdbb5a907d1bb75e21ac220a68297a552b3ec39f9561019",
+      "结果/问题2/result2_raw.npz": "e84d5837b8529285570b1700015af266f8368fe5751a8bd1441f32f8e82550c0",
+      "结果/问题2/表3_温度.json": "552599c6685b22b9031a061ea0633626b89b4266df8767d3425e00a8cb4785a6",
+      "结果/问题2/表4_水分浓度.json": "f1e32536efcf53435174f03ad55c2431e80d8f5fed754a5441e719b366b332e1",
+      "结果/问题2/摘要.json": "987a565cfb1a0b8d7e328701ebd3a662b7a513cfdfc47b29366f0aa878a6a672",
+      "结果/问题3/result3_raw.npz": "69410e1b8b061167c4b71eded3cdeec7e196d1a1cf5fc92167c960edb4afaba6",
+      "结果/问题3/表5_水分浓度.json": "cb116a16589b5fb41e710537be48f00c229bfb91daf1f616a0800ccb2ea61bf3",
+      "结果/问题3/摘要.json": "e8ce9fb87049a13e4ee20e8808e84f91489a8d423d28f747914c12ca8195243f",
+      "结果/问题4/result4_raw.npz": "1a9c359efaa6998ec7bb4169b93449875615aa28c3461ee0af51eaa63796a1f9",
+      "结果/问题4/表6_水分浓度.json": "408adebd185f3a1c93b8338d0fecda3784b78b6165166a14c7a1be3e42503f88",
+      "结果/问题4/摘要.json": "4fbe4b127602b5bf74406f165db25fcf72e0eba874438934c28d8c218745f3a1",
+      "验证/数值验证.json": "634a1d2eb633cb55f4544e12cf2eecaf9493c60eaad387f6e3b2ad1397573ad7",
+      "验证/时间精度.json": "ff8d311c91afaa301e97c2a1bae25f0f1b0ea583d53ba5e356fc546d569b84e6",
+      "验证/网格收敛.json": "fa969b48e379af192c95156f9e30ecd35980ce3027e724fc0de9e1b2d51517f5",
+      "验证/交付自检.json": "ef9cf7935ad9e3e0966ab9d1b5cd7487130f2d42809ef0ed014c873fcb837d18",
+      "验证/问题4验证.json": "86f47d74b71dcc3d15db7d9aa1d77ecbe5a00cf8e0ecf858410d3ef2d9126897"
+    }
+  },
+  "after": {
+    "时间": "2026-09-17T23:42:02.006231+08:00",
+    "哈希": {
+      "结果/问题1/result1_raw.npz": "ac9f5531895b3a35dcdf90e257573deb09ac596ee3afb257b4ac08feaed690d6",
+      "结果/问题1/表1_温度.json": "d83cfb375304f6833cfba82c83e178599f48bcd611c35af7d3628d4fb90a761b",
+      "结果/问题1/表2_水分浓度.json": "fb3bc4070447b9745c272db99b6a1d853983180e40d7f899952029c854925cc8",
+      "结果/问题1/摘要.json": "43745c88f41eb8a73bdbb5a907d1bb75e21ac220a68297a552b3ec39f9561019",
+      "结果/问题2/result2_raw.npz": "e84d5837b8529285570b1700015af266f8368fe5751a8bd1441f32f8e82550c0",
+      "结果/问题2/表3_温度.json": "552599c6685b22b9031a061ea0633626b89b4266df8767d3425e00a8cb4785a6",
+      "结果/问题2/表4_水分浓度.json": "f1e32536efcf53435174f03ad55c2431e80d8f5fed754a5441e719b366b332e1",
+      "结果/问题2/摘要.json": "987a565cfb1a0b8d7e328701ebd3a662b7a513cfdfc47b29366f0aa878a6a672",
+      "结果/问题3/result3_raw.npz": "fc5018697dcf69e66f6aa6bbbb652ef1dbada9a2540c379b72531f5871b9bd44",
+      "结果/问题3/表5_水分浓度.json": "e0bad019bd7985f6f06df46a282e055860df254cc46fcb52f3fcad30727f67f9",
+      "结果/问题3/摘要.json": "eadf3928fd5ff69034c60c79e2cddc4acf6f6b19b374885a49f8c144f698de7b",
+      "结果/问题4/result4_raw.npz": "fc34a76c7761a191df571c1d6d82563be3896d0033d7885b80445f3d46acab80",
+      "结果/问题4/表6_水分浓度.json": "46749859f9d53c015d11c59d4d8f742344045982decd697e3aa0c8adc240af5f",
+      "结果/问题4/摘要.json": "05fc471866c621476e11dc27d6ec90092fabeb6e2350e37ff8c4e6b7081a9b64",
+      "验证/数值验证.json": "634a1d2eb633cb55f4544e12cf2eecaf9493c60eaad387f6e3b2ad1397573ad7",
+      "验证/时间精度.json": "4db339f6e8ce0e1353d376a75892a04fd76399384b3ba42249a8e0589a74818c",
+      "验证/网格收敛.json": "1ab7f2f161ffba7c81379a995512d03507c57bd6ef551afe7f3bda4528a41626",
+      "验证/交付自检.json": "b910fc29663391be67d9261cef823e1103a88ea22cb3ca2b6b323f17e3549989",
+      "验证/问题4验证.json": "c4d6253bd7e646c446a0ecf1eea0a9b55ad7a20fe4c12907a42afb352599526e"
+    }
+  },
+  "比对": {
+    "未改动": [
+      "结果/问题1/result1_raw.npz",
+      "结果/问题1/表1_温度.json",
+      "结果/问题1/表2_水分浓度.json",
+      "结果/问题1/摘要.json",
+      "结果/问题2/result2_raw.npz",
+      "结果/问题2/表3_温度.json",
+      "结果/问题2/表4_水分浓度.json",
+      "结果/问题2/摘要.json",
+      "验证/数值验证.json"
+    ],
+    "已变化": [
+      "结果/问题3/result3_raw.npz",
+      "结果/问题3/表5_水分浓度.json",
+      "结果/问题3/摘要.json",
+      "结果/问题4/result4_raw.npz",
+      "结果/问题4/表6_水分浓度.json",
+      "结果/问题4/摘要.json",
+      "验证/时间精度.json",
+      "验证/网格收敛.json",
+      "验证/交付自检.json",
+      "验证/问题4验证.json"
+    ],
+    "明细": [
+      {
+        "文件": "结果/问题1/result1_raw.npz",
+        "before": "ac9f5531895b3a35dcdf90e257573deb09ac596ee3afb257b4ac08feaed690d6",
+        "after": "ac9f5531895b3a35dcdf90e257573deb09ac596ee3afb257b4ac08feaed690d6",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "结果/问题1/表1_温度.json",
+        "before": "d83cfb375304f6833cfba82c83e178599f48bcd611c35af7d3628d4fb90a761b",
+        "after": "d83cfb375304f6833cfba82c83e178599f48bcd611c35af7d3628d4fb90a761b",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "结果/问题1/表2_水分浓度.json",
+        "before": "fb3bc4070447b9745c272db99b6a1d853983180e40d7f899952029c854925cc8",
+        "after": "fb3bc4070447b9745c272db99b6a1d853983180e40d7f899952029c854925cc8",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "结果/问题1/摘要.json",
+        "before": "43745c88f41eb8a73bdbb5a907d1bb75e21ac220a68297a552b3ec39f9561019",
+        "after": "43745c88f41eb8a73bdbb5a907d1bb75e21ac220a68297a552b3ec39f9561019",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "结果/问题2/result2_raw.npz",
+        "before": "e84d5837b8529285570b1700015af266f8368fe5751a8bd1441f32f8e82550c0",
+        "after": "e84d5837b8529285570b1700015af266f8368fe5751a8bd1441f32f8e82550c0",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "结果/问题2/表3_温度.json",
+        "before": "552599c6685b22b9031a061ea0633626b89b4266df8767d3425e00a8cb4785a6",
+        "after": "552599c6685b22b9031a061ea0633626b89b4266df8767d3425e00a8cb4785a6",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "结果/问题2/表4_水分浓度.json",
+        "before": "f1e32536efcf53435174f03ad55c2431e80d8f5fed754a5441e719b366b332e1",
+        "after": "f1e32536efcf53435174f03ad55c2431e80d8f5fed754a5441e719b366b332e1",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "结果/问题2/摘要.json",
+        "before": "987a565cfb1a0b8d7e328701ebd3a662b7a513cfdfc47b29366f0aa878a6a672",
+        "after": "987a565cfb1a0b8d7e328701ebd3a662b7a513cfdfc47b29366f0aa878a6a672",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "结果/问题3/result3_raw.npz",
+        "before": "69410e1b8b061167c4b71eded3cdeec7e196d1a1cf5fc92167c960edb4afaba6",
+        "after": "fc5018697dcf69e66f6aa6bbbb652ef1dbada9a2540c379b72531f5871b9bd44",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "结果/问题3/表5_水分浓度.json",
+        "before": "cb116a16589b5fb41e710537be48f00c229bfb91daf1f616a0800ccb2ea61bf3",
+        "after": "e0bad019bd7985f6f06df46a282e055860df254cc46fcb52f3fcad30727f67f9",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "结果/问题3/摘要.json",
+        "before": "e8ce9fb87049a13e4ee20e8808e84f91489a8d423d28f747914c12ca8195243f",
+        "after": "eadf3928fd5ff69034c60c79e2cddc4acf6f6b19b374885a49f8c144f698de7b",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "结果/问题4/result4_raw.npz",
+        "before": "1a9c359efaa6998ec7bb4169b93449875615aa28c3461ee0af51eaa63796a1f9",
+        "after": "fc34a76c7761a191df571c1d6d82563be3896d0033d7885b80445f3d46acab80",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "结果/问题4/表6_水分浓度.json",
+        "before": "408adebd185f3a1c93b8338d0fecda3784b78b6165166a14c7a1be3e42503f88",
+        "after": "46749859f9d53c015d11c59d4d8f742344045982decd697e3aa0c8adc240af5f",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "结果/问题4/摘要.json",
+        "before": "4fbe4b127602b5bf74406f165db25fcf72e0eba874438934c28d8c218745f3a1",
+        "after": "05fc471866c621476e11dc27d6ec90092fabeb6e2350e37ff8c4e6b7081a9b64",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "验证/数值验证.json",
+        "before": "634a1d2eb633cb55f4544e12cf2eecaf9493c60eaad387f6e3b2ad1397573ad7",
+        "after": "634a1d2eb633cb55f4544e12cf2eecaf9493c60eaad387f6e3b2ad1397573ad7",
+        "是否变化": false,
+        "状态": "未改动(一致)"
+      },
+      {
+        "文件": "验证/时间精度.json",
+        "before": "ff8d311c91afaa301e97c2a1bae25f0f1b0ea583d53ba5e356fc546d569b84e6",
+        "after": "4db339f6e8ce0e1353d376a75892a04fd76399384b3ba42249a8e0589a74818c",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "验证/网格收敛.json",
+        "before": "fa969b48e379af192c95156f9e30ecd35980ce3027e724fc0de9e1b2d51517f5",
+        "after": "1ab7f2f161ffba7c81379a995512d03507c57bd6ef551afe7f3bda4528a41626",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "验证/交付自检.json",
+        "before": "ef9cf7935ad9e3e0966ab9d1b5cd7487130f2d42809ef0ed014c873fcb837d18",
+        "after": "b910fc29663391be67d9261cef823e1103a88ea22cb3ca2b6b323f17e3549989",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      },
+      {
+        "文件": "验证/问题4验证.json",
+        "before": "86f47d74b71dcc3d15db7d9aa1d77ecbe5a00cf8e0ecf858410d3ef2d9126897",
+        "after": "c4d6253bd7e646c446a0ecf1eea0a9b55ad7a20fe4c12907a42afb352599526e",
+        "是否变化": true,
+        "状态": "已重算(变化)"
+      }
+    ],
+    "问题1和2全部未改动": true,
+    "问题1和2未改动文件数": 8,
+    "问题1和2文件数": 8
+  }
+}

@@ -1,0 +1,49 @@
+{
+    "source_doc":  "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\format2026.doc",
+    "output_txt":  "D:\\CodexProject\\3-高教社杯数模竞赛\\2-解题\\资料\\论文格式原文.txt",
+    "word_pids_before":  [
+
+                         ],
+    "word_pids_after":  [
+                            19348
+                        ],
+    "new_word_pids":  [
+                          19348
+                      ],
+    "quit_our_own_instance":  true,
+    "quit_errors":  [
+
+                    ],
+    "word_pids_still_running":  [
+
+                                ],
+    "protected_view_used":  false,
+    "char_count":  3171,
+    "line_count":  105,
+    "table_count":  1,
+    "tables":  [
+                   [
+                       [
+                           "\n评\n阅\n人\n\n\t",
+                           "\n\t",
+                           "\n\t",
+                           "\n\t",
+                           "\n\t",
+                           "\n\t",
+                           "\n\t"
+                       ],
+                       [
+                           "\n备\n注\n\n\t",
+                           "\n\t",
+                           "\n\t",
+                           "\n\t",
+                           "\n\t",
+                           "\n\t",
+                           "\n\t"
+                       ]
+                   ]
+               ],
+    "error":  null,
+    "read_only":  true,
+    "saved_by_word":  false
+}

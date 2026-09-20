@@ -1,0 +1,2449 @@
+{
+  "生成时间": "2026-09-17T09:44:34.518832+08:00",
+  "工作目录": "D:\\CodexProject\\3-高教社杯数模竞赛",
+  "解释器": "C:\\Users\\vae\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "Python版本": "3.12.14",
+  "平台": "Windows-11-10.0.22631-SP0",
+  "数据来源目录": "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\A题",
+  "文件": [
+    {
+      "文件名": "附件1.xlsx",
+      "内容": "题目数据：烘干初期烘房温度与水分浓度",
+      "相对路径": "1-赛题/CUMCM2026Problems/A题/附件/附件1.xlsx",
+      "绝对路径": "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\A题\\附件\\附件1.xlsx",
+      "文件大小字节": 16586,
+      "工作表数量": 1,
+      "工作表": [
+        {
+          "名称": "Sheet1",
+          "维度": "A1:C242",
+          "行数": 242,
+          "列数": 3,
+          "合并单元格": [],
+          "含公式": false,
+          "公式": [],
+          "表头": {
+            "行号": 1,
+            "内容": [
+              "时间",
+              "温度",
+              "水分浓度"
+            ]
+          },
+          "列": [
+            {
+              "列": "A",
+              "表头": "时间",
+              "非空单元格数": 241,
+              "数值单元格数": 241,
+              "数据类型": [
+                "int"
+              ],
+              "首个有效值": {
+                "单元格": "A2",
+                "行号": 2,
+                "值": 0
+              },
+              "末个有效值": {
+                "单元格": "A242",
+                "行号": 242,
+                "值": 14400
+              },
+              "有效数据行区间": [
+                2,
+                242
+              ],
+              "数值范围": {
+                "最小": 0,
+                "最大": 14400
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": []
+            },
+            {
+              "列": "B",
+              "表头": "温度",
+              "非空单元格数": 241,
+              "数值单元格数": 241,
+              "数据类型": [
+                "float",
+                "int"
+              ],
+              "首个有效值": {
+                "单元格": "B2",
+                "行号": 2,
+                "值": 28
+              },
+              "末个有效值": {
+                "单元格": "B242",
+                "行号": 242,
+                "值": 50.165
+              },
+              "有效数据行区间": [
+                2,
+                242
+              ],
+              "数值范围": {
+                "最小": 28,
+                "最大": 50.246
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": []
+            },
+            {
+              "列": "C",
+              "表头": "水分浓度",
+              "非空单元格数": 241,
+              "数值单元格数": 241,
+              "数据类型": [
+                "float"
+              ],
+              "首个有效值": {
+                "单元格": "C2",
+                "行号": 2,
+                "值": 0.01963
+              },
+              "末个有效值": {
+                "单元格": "C242",
+                "行号": 242,
+                "值": 0.04986
+              },
+              "有效数据行区间": [
+                2,
+                242
+              ],
+              "数值范围": {
+                "最小": 0.01963,
+                "最大": 0.05025
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": []
+            }
+          ],
+          "首行有效数据": {
+            "行号": 2,
+            "单元格": [
+              0,
+              28,
+              0.01963
+            ]
+          },
+          "末行有效数据": {
+            "行号": 242,
+            "单元格": [
+              14400,
+              50.165,
+              0.04986
+            ]
+          },
+          "有效数据行数": 241,
+          "缺失值合计": 0,
+          "省略号占位单元格": [],
+          "空白单元格": [],
+          "空白单元格总数": 0
+        }
+      ]
+    },
+    {
+      "文件名": "附件2.xlsx",
+      "内容": "题目数据：烘干过程中药材半径",
+      "相对路径": "1-赛题/CUMCM2026Problems/A题/附件/附件2.xlsx",
+      "绝对路径": "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\A题\\附件\\附件2.xlsx",
+      "文件大小字节": 11485,
+      "工作表数量": 1,
+      "工作表": [
+        {
+          "名称": "Sheet1",
+          "维度": "A1:B146",
+          "行数": 146,
+          "列数": 2,
+          "合并单元格": [],
+          "含公式": false,
+          "公式": [],
+          "表头": {
+            "行号": 1,
+            "内容": [
+              "时间",
+              "半径"
+            ]
+          },
+          "列": [
+            {
+              "列": "A",
+              "表头": "时间",
+              "非空单元格数": 145,
+              "数值单元格数": 145,
+              "数据类型": [
+                "int"
+              ],
+              "首个有效值": {
+                "单元格": "A2",
+                "行号": 2,
+                "值": 0
+              },
+              "末个有效值": {
+                "单元格": "A146",
+                "行号": 146,
+                "值": 259200
+              },
+              "有效数据行区间": [
+                2,
+                146
+              ],
+              "数值范围": {
+                "最小": 0,
+                "最大": 259200
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": []
+            },
+            {
+              "列": "B",
+              "表头": "半径",
+              "非空单元格数": 145,
+              "数值单元格数": 145,
+              "数据类型": [
+                "float",
+                "int"
+              ],
+              "首个有效值": {
+                "单元格": "B2",
+                "行号": 2,
+                "值": 2
+              },
+              "末个有效值": {
+                "单元格": "B146",
+                "行号": 146,
+                "值": 1.198
+              },
+              "有效数据行区间": [
+                2,
+                146
+              ],
+              "数值范围": {
+                "最小": 1.198,
+                "最大": 2
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": []
+            }
+          ],
+          "首行有效数据": {
+            "行号": 2,
+            "单元格": [
+              0,
+              2
+            ]
+          },
+          "末行有效数据": {
+            "行号": 146,
+            "单元格": [
+              259200,
+              1.198
+            ]
+          },
+          "有效数据行数": 145,
+          "缺失值合计": 0,
+          "省略号占位单元格": [],
+          "空白单元格": [],
+          "空白单元格总数": 0
+        }
+      ]
+    },
+    {
+      "文件名": "result1.xlsx",
+      "内容": "问题1结果模板",
+      "相对路径": "1-赛题/CUMCM2026Problems/A题/附件/附件3/result1.xlsx",
+      "绝对路径": "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\A题\\附件\\附件3\\result1.xlsx",
+      "文件大小字节": 10073,
+      "工作表数量": 2,
+      "工作表": [
+        {
+          "名称": "温度",
+          "维度": "A1:F5",
+          "行数": 5,
+          "列数": 6,
+          "合并单元格": [],
+          "含公式": false,
+          "公式": [],
+          "表头": {
+            "行号": 1,
+            "内容": [
+              "时间\\到药材中心的距离",
+              0,
+              0.1,
+              0.2,
+              "…",
+              2
+            ]
+          },
+          "列": [
+            {
+              "列": "A",
+              "表头": "时间\\到药材中心的距离",
+              "非空单元格数": 4,
+              "数值单元格数": 3,
+              "数据类型": [
+                "int",
+                "str"
+              ],
+              "首个有效值": {
+                "单元格": "A2",
+                "行号": 2,
+                "值": 1
+              },
+              "末个有效值": {
+                "单元格": "A5",
+                "行号": 5,
+                "值": "…"
+              },
+              "有效数据行区间": [
+                2,
+                5
+              ],
+              "数值范围": {
+                "最小": 1,
+                "最大": 3
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": [
+                5
+              ]
+            },
+            {
+              "列": "B",
+              "表头": 0,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "C",
+              "表头": 0.1,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "D",
+              "表头": 0.2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "E",
+              "表头": "…",
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "F",
+              "表头": 2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            }
+          ],
+          "首行有效数据": {
+            "行号": 2,
+            "单元格": [
+              1,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "末行有效数据": {
+            "行号": 5,
+            "单元格": [
+              "…",
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "有效数据行数": 4,
+          "缺失值合计": 20,
+          "省略号占位单元格": [
+            {
+              "单元格": "E1",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "A5",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格": [
+            {
+              "单元格": "B2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格总数": 20
+        },
+        {
+          "名称": "水分浓度",
+          "维度": "A1:F5",
+          "行数": 5,
+          "列数": 6,
+          "合并单元格": [],
+          "含公式": false,
+          "公式": [],
+          "表头": {
+            "行号": 1,
+            "内容": [
+              "时间\\到药材中心的距离",
+              0,
+              0.1,
+              0.2,
+              "…",
+              2
+            ]
+          },
+          "列": [
+            {
+              "列": "A",
+              "表头": "时间\\到药材中心的距离",
+              "非空单元格数": 4,
+              "数值单元格数": 3,
+              "数据类型": [
+                "int",
+                "str"
+              ],
+              "首个有效值": {
+                "单元格": "A2",
+                "行号": 2,
+                "值": 1
+              },
+              "末个有效值": {
+                "单元格": "A5",
+                "行号": 5,
+                "值": "…"
+              },
+              "有效数据行区间": [
+                2,
+                5
+              ],
+              "数值范围": {
+                "最小": 1,
+                "最大": 3
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": [
+                5
+              ]
+            },
+            {
+              "列": "B",
+              "表头": 0,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "C",
+              "表头": 0.1,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "D",
+              "表头": 0.2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "E",
+              "表头": "…",
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "F",
+              "表头": 2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            }
+          ],
+          "首行有效数据": {
+            "行号": 2,
+            "单元格": [
+              1,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "末行有效数据": {
+            "行号": 5,
+            "单元格": [
+              "…",
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "有效数据行数": 4,
+          "缺失值合计": 20,
+          "省略号占位单元格": [
+            {
+              "单元格": "E1",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "A5",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格": [
+            {
+              "单元格": "B2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格总数": 20
+        }
+      ]
+    },
+    {
+      "文件名": "result2.xlsx",
+      "内容": "问题2结果模板",
+      "相对路径": "1-赛题/CUMCM2026Problems/A题/附件/附件3/result2.xlsx",
+      "绝对路径": "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\A题\\附件\\附件3\\result2.xlsx",
+      "文件大小字节": 10073,
+      "工作表数量": 2,
+      "工作表": [
+        {
+          "名称": "温度",
+          "维度": "A1:F5",
+          "行数": 5,
+          "列数": 6,
+          "合并单元格": [],
+          "含公式": false,
+          "公式": [],
+          "表头": {
+            "行号": 1,
+            "内容": [
+              "时间\\到药材中心的距离",
+              0,
+              0.1,
+              0.2,
+              "…",
+              2
+            ]
+          },
+          "列": [
+            {
+              "列": "A",
+              "表头": "时间\\到药材中心的距离",
+              "非空单元格数": 4,
+              "数值单元格数": 3,
+              "数据类型": [
+                "int",
+                "str"
+              ],
+              "首个有效值": {
+                "单元格": "A2",
+                "行号": 2,
+                "值": 1
+              },
+              "末个有效值": {
+                "单元格": "A5",
+                "行号": 5,
+                "值": "…"
+              },
+              "有效数据行区间": [
+                2,
+                5
+              ],
+              "数值范围": {
+                "最小": 1,
+                "最大": 3
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": [
+                5
+              ]
+            },
+            {
+              "列": "B",
+              "表头": 0,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "C",
+              "表头": 0.1,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "D",
+              "表头": 0.2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "E",
+              "表头": "…",
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "F",
+              "表头": 2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            }
+          ],
+          "首行有效数据": {
+            "行号": 2,
+            "单元格": [
+              1,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "末行有效数据": {
+            "行号": 5,
+            "单元格": [
+              "…",
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "有效数据行数": 4,
+          "缺失值合计": 20,
+          "省略号占位单元格": [
+            {
+              "单元格": "E1",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "A5",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格": [
+            {
+              "单元格": "B2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格总数": 20
+        },
+        {
+          "名称": "水分浓度",
+          "维度": "A1:F5",
+          "行数": 5,
+          "列数": 6,
+          "合并单元格": [],
+          "含公式": false,
+          "公式": [],
+          "表头": {
+            "行号": 1,
+            "内容": [
+              "时间\\到药材中心的距离",
+              0,
+              0.1,
+              0.2,
+              "…",
+              2
+            ]
+          },
+          "列": [
+            {
+              "列": "A",
+              "表头": "时间\\到药材中心的距离",
+              "非空单元格数": 4,
+              "数值单元格数": 3,
+              "数据类型": [
+                "int",
+                "str"
+              ],
+              "首个有效值": {
+                "单元格": "A2",
+                "行号": 2,
+                "值": 1
+              },
+              "末个有效值": {
+                "单元格": "A5",
+                "行号": 5,
+                "值": "…"
+              },
+              "有效数据行区间": [
+                2,
+                5
+              ],
+              "数值范围": {
+                "最小": 1,
+                "最大": 3
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": [
+                5
+              ]
+            },
+            {
+              "列": "B",
+              "表头": 0,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "C",
+              "表头": 0.1,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "D",
+              "表头": 0.2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "E",
+              "表头": "…",
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "F",
+              "表头": 2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            }
+          ],
+          "首行有效数据": {
+            "行号": 2,
+            "单元格": [
+              1,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "末行有效数据": {
+            "行号": 5,
+            "单元格": [
+              "…",
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "有效数据行数": 4,
+          "缺失值合计": 20,
+          "省略号占位单元格": [
+            {
+              "单元格": "E1",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "A5",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格": [
+            {
+              "单元格": "B2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格总数": 20
+        }
+      ]
+    },
+    {
+      "文件名": "result3.xlsx",
+      "内容": "问题3结果模板",
+      "相对路径": "1-赛题/CUMCM2026Problems/A题/附件/附件3/result3.xlsx",
+      "绝对路径": "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\A题\\附件\\附件3\\result3.xlsx",
+      "文件大小字节": 9345,
+      "工作表数量": 1,
+      "工作表": [
+        {
+          "名称": "Sheet1",
+          "维度": "A1:F5",
+          "行数": 5,
+          "列数": 6,
+          "合并单元格": [],
+          "含公式": false,
+          "公式": [],
+          "表头": {
+            "行号": 1,
+            "内容": [
+              "时间\\到药材中心的距离",
+              0,
+              0.1,
+              0.2,
+              "…",
+              2
+            ]
+          },
+          "列": [
+            {
+              "列": "A",
+              "表头": "时间\\到药材中心的距离",
+              "非空单元格数": 4,
+              "数值单元格数": 3,
+              "数据类型": [
+                "int",
+                "str"
+              ],
+              "首个有效值": {
+                "单元格": "A2",
+                "行号": 2,
+                "值": 60
+              },
+              "末个有效值": {
+                "单元格": "A5",
+                "行号": 5,
+                "值": "…"
+              },
+              "有效数据行区间": [
+                2,
+                5
+              ],
+              "数值范围": {
+                "最小": 60,
+                "最大": 180
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": [
+                5
+              ]
+            },
+            {
+              "列": "B",
+              "表头": 0,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "C",
+              "表头": 0.1,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "D",
+              "表头": 0.2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "E",
+              "表头": "…",
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "F",
+              "表头": 2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            }
+          ],
+          "首行有效数据": {
+            "行号": 2,
+            "单元格": [
+              60,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "末行有效数据": {
+            "行号": 5,
+            "单元格": [
+              "…",
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "有效数据行数": 4,
+          "缺失值合计": 20,
+          "省略号占位单元格": [
+            {
+              "单元格": "E1",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "A5",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格": [
+            {
+              "单元格": "B2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格总数": 20
+        }
+      ]
+    },
+    {
+      "文件名": "result4.xlsx",
+      "内容": "问题4结果模板",
+      "相对路径": "1-赛题/CUMCM2026Problems/A题/附件/附件3/result4.xlsx",
+      "绝对路径": "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\A题\\附件\\附件3\\result4.xlsx",
+      "文件大小字节": 9351,
+      "工作表数量": 1,
+      "工作表": [
+        {
+          "名称": "Sheet1",
+          "维度": "A1:F5",
+          "行数": 5,
+          "列数": 6,
+          "合并单元格": [],
+          "含公式": false,
+          "公式": [],
+          "表头": {
+            "行号": 1,
+            "内容": [
+              "时间\\到药材中心的距离",
+              0,
+              0.1,
+              0.2,
+              "…",
+              "药材表面"
+            ]
+          },
+          "列": [
+            {
+              "列": "A",
+              "表头": "时间\\到药材中心的距离",
+              "非空单元格数": 4,
+              "数值单元格数": 3,
+              "数据类型": [
+                "int",
+                "str"
+              ],
+              "首个有效值": {
+                "单元格": "A2",
+                "行号": 2,
+                "值": 60
+              },
+              "末个有效值": {
+                "单元格": "A5",
+                "行号": 5,
+                "值": "…"
+              },
+              "有效数据行区间": [
+                2,
+                5
+              ],
+              "数值范围": {
+                "最小": 60,
+                "最大": 180
+              },
+              "使用范围内空白单元格数": 0,
+              "省略号占位行号": [
+                5
+              ]
+            },
+            {
+              "列": "B",
+              "表头": 0,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "C",
+              "表头": 0.1,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "D",
+              "表头": 0.2,
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "E",
+              "表头": "…",
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            },
+            {
+              "列": "F",
+              "表头": "药材表面",
+              "非空单元格数": 0,
+              "数值单元格数": 0,
+              "数据类型": [],
+              "首个有效值": null,
+              "末个有效值": null,
+              "有效数据行区间": null,
+              "数值范围": null,
+              "使用范围内空白单元格数": 4,
+              "省略号占位行号": []
+            }
+          ],
+          "首行有效数据": {
+            "行号": 2,
+            "单元格": [
+              60,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "末行有效数据": {
+            "行号": 5,
+            "单元格": [
+              "…",
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "有效数据行数": 4,
+          "缺失值合计": 20,
+          "省略号占位单元格": [
+            {
+              "单元格": "E1",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "A5",
+              "值": "…",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格": [
+            {
+              "单元格": "B2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F2",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F3",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F4",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "B5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "C5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "D5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "E5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            },
+            {
+              "单元格": "F5",
+              "number_format": "General",
+              "has_border": false,
+              "fill_type": null,
+              "fill_rgb": null
+            }
+          ],
+          "空白单元格总数": 20
+        }
+      ]
+    }
+  ],
+  "附件1_时域": {
+    "起始时刻_s": 0,
+    "结束时刻_s": 14400,
+    "覆盖时长_h": 4.0,
+    "时间点数": 241,
+    "步长_s": 60,
+    "步长唯一": true,
+    "说明": "附件1 只覆盖烘干最初 0~14400 s（0~4.0 h），步长 60 s。"
+  },
+  "附件2_末端半径": {
+    "起始半径_cm": 2,
+    "末端半径_cm": 1.198,
+    "末端时刻_s": 259200,
+    "末端时刻_h": 72.0,
+    "半径最小值_cm": 1.198,
+    "半径最大值_cm": 2,
+    "时间点数": 145,
+    "步长_s": 1800,
+    "说明": "附件2 给出 145 个时间点的半径，从 2 cm 收缩到 1.198 cm；末个时间点 259200 s（72.0 h）对应半径 1.198 cm，其后如需继续计算必须给出半径外推假设。"
+  },
+  "题目全文_文本规范": {
+    "说明": "题目全文.txt 由 PDF 直接提取，公式中的变量使用 Unicode 数学斜体字母，减号是 U+2212 而非 ASCII 连字符。按 ASCII 字符串检索公式会失败，解析时需先做字符规范化（见 需求清单.md 第 3 节的 ASCII 转写）。",
+    "非ASCII非汉字字符": [
+      {
+        "字符": "（",
+        "码位": "U+FF08",
+        "次数": 47,
+        "Unicode名称": "FULLWIDTH LEFT PARENTHESIS",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "）",
+        "码位": "U+FF09",
+        "次数": 47,
+        "Unicode名称": "FULLWIDTH RIGHT PARENTHESIS",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "，",
+        "码位": "U+FF0C",
+        "次数": 46,
+        "Unicode名称": "FULLWIDTH COMMA",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "：",
+        "码位": "U+FF1A",
+        "次数": 36,
+        "Unicode名称": "FULLWIDTH COLON",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "。",
+        "码位": "U+3002",
+        "次数": 26,
+        "Unicode名称": "IDEOGRAPHIC FULL STOP",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "、",
+        "码位": "U+3001",
+        "次数": 26,
+        "Unicode名称": "IDEOGRAPHIC COMMA",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "𝐶",
+        "码位": "U+1D436",
+        "次数": 16,
+        "Unicode名称": "MATHEMATICAL ITALIC CAPITAL C",
+        "类别": "数学斜体"
+      },
+      {
+        "字符": "−",
+        "码位": "U+2212",
+        "次数": 9,
+        "Unicode名称": "MINUS SIGN",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "·",
+        "码位": "U+00B7",
+        "次数": 7,
+        "Unicode名称": "MIDDLE DOT",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "𝐷",
+        "码位": "U+1D437",
+        "次数": 6,
+        "Unicode名称": "MATHEMATICAL ITALIC CAPITAL D",
+        "类别": "数学斜体"
+      },
+      {
+        "字符": "“",
+        "码位": "U+201C",
+        "次数": 5,
+        "Unicode名称": "LEFT DOUBLE QUOTATION MARK",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "”",
+        "码位": "U+201D",
+        "次数": 5,
+        "Unicode名称": "RIGHT DOUBLE QUOTATION MARK",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "°",
+        "码位": "U+00B0",
+        "次数": 5,
+        "Unicode名称": "DEGREE SIGN",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "×",
+        "码位": "U+00D7",
+        "次数": 4,
+        "Unicode名称": "MULTIPLICATION SIGN",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "𝜌",
+        "码位": "U+1D70C",
+        "次数": 4,
+        "Unicode名称": "MATHEMATICAL ITALIC SMALL RHO",
+        "类别": "数学斜体"
+      },
+      {
+        "字符": "𝑐",
+        "码位": "U+1D450",
+        "次数": 4,
+        "Unicode名称": "MATHEMATICAL ITALIC SMALL C",
+        "类别": "数学斜体"
+      },
+      {
+        "字符": "𝑝",
+        "码位": "U+1D45D",
+        "次数": 4,
+        "Unicode名称": "MATHEMATICAL ITALIC SMALL P",
+        "类别": "数学斜体"
+      },
+      {
+        "字符": "∙",
+        "码位": "U+2219",
+        "次数": 4,
+        "Unicode名称": "BULLET OPERATOR",
+        "类别": "标点/符号"
+      },
+      {
+        "字符": "𝑘",
+        "码位": "U+1D458",
+        "次数": 4,
+        "Unicode名称": "MATHEMATICAL ITALIC SMALL K",
+        "类别": "数学斜体"
+      },
+      {
+        "字符": "𝑇",
+        "码位": "U+1D447",
+        "次数": 4,
+        "Unicode名称": "MATHEMATICAL ITALIC CAPITAL T",
+        "类别": "数学斜体"
+      },
+      {
+        "字符": "„",
+        "码位": "U+201E",
+        "次数": 3,
+        "Unicode名称": "DOUBLE LOW-9 QUOTATION MARK",
+        "类别": "标点/符号"
+      }
+    ],
+    "ASCII转写对照": {
+      "ρ": "rho",
+      "c_p": "cp",
+      "k": "k",
+      "D": "D",
+      "C": "C",
+      "T": "T",
+      "U+2212 −": "ASCII '-'",
+      "U+2219 ∙ / U+00B7 ·": "ASCII '*'",
+      "U+00D7 ×": "ASCII '*'",
+      "U+1D436 𝐶": "C",
+      "U+1D437 𝐷": "D",
+      "U+1D447 𝑇": "T",
+      "U+1D70C 𝜌": "rho",
+      "U+1D450 𝑐": "c",
+      "U+1D45D 𝑝": "p",
+      "U+1D458 𝑘": "k"
+    }
+  },
+  "模板空白表达方式": {
+    "摘要": "模板只给出表头、3 行示例时间和 1 行省略号占位行，真正的结果单元格全部为空（无公式、无填充），需要用真实数值覆盖并向下/向右扩展到题目要求的完整网格。",
+    "逐表": [
+      {
+        "文件": "result1.xlsx",
+        "工作表": "温度",
+        "维度": "A1:F5",
+        "表头": [
+          "时间\\到药材中心的距离",
+          0,
+          0.1,
+          0.2,
+          "…",
+          2
+        ],
+        "省略号占位单元格": [
+          "E1",
+          "A5"
+        ],
+        "空白单元格总数": 20,
+        "含公式": false
+      },
+      {
+        "文件": "result1.xlsx",
+        "工作表": "水分浓度",
+        "维度": "A1:F5",
+        "表头": [
+          "时间\\到药材中心的距离",
+          0,
+          0.1,
+          0.2,
+          "…",
+          2
+        ],
+        "省略号占位单元格": [
+          "E1",
+          "A5"
+        ],
+        "空白单元格总数": 20,
+        "含公式": false
+      },
+      {
+        "文件": "result2.xlsx",
+        "工作表": "温度",
+        "维度": "A1:F5",
+        "表头": [
+          "时间\\到药材中心的距离",
+          0,
+          0.1,
+          0.2,
+          "…",
+          2
+        ],
+        "省略号占位单元格": [
+          "E1",
+          "A5"
+        ],
+        "空白单元格总数": 20,
+        "含公式": false
+      },
+      {
+        "文件": "result2.xlsx",
+        "工作表": "水分浓度",
+        "维度": "A1:F5",
+        "表头": [
+          "时间\\到药材中心的距离",
+          0,
+          0.1,
+          0.2,
+          "…",
+          2
+        ],
+        "省略号占位单元格": [
+          "E1",
+          "A5"
+        ],
+        "空白单元格总数": 20,
+        "含公式": false
+      },
+      {
+        "文件": "result3.xlsx",
+        "工作表": "Sheet1",
+        "维度": "A1:F5",
+        "表头": [
+          "时间\\到药材中心的距离",
+          0,
+          0.1,
+          0.2,
+          "…",
+          2
+        ],
+        "省略号占位单元格": [
+          "E1",
+          "A5"
+        ],
+        "空白单元格总数": 20,
+        "含公式": false
+      },
+      {
+        "文件": "result4.xlsx",
+        "工作表": "Sheet1",
+        "维度": "A1:F5",
+        "表头": [
+          "时间\\到药材中心的距离",
+          0,
+          0.1,
+          0.2,
+          "…",
+          "药材表面"
+        ],
+        "省略号占位单元格": [
+          "E1",
+          "A5"
+        ],
+        "空白单元格总数": 20,
+        "含公式": false
+      }
+    ],
+    "省略号字符": "…",
+    "省略号含义": "表示“按规律继续”，不是数值，正式提交前必须被真实数据行替换。"
+  },
+  "完整数据导出": [
+    {
+      "输出": "附件1_完整数据.json",
+      "行数": 241,
+      "表头": [
+        "时间",
+        "温度",
+        "水分浓度"
+      ]
+    },
+    {
+      "输出": "附件2_完整数据.json",
+      "行数": 145,
+      "表头": [
+        "时间",
+        "半径"
+      ]
+    }
+  ],
+  "未写入任何源文件": true
+}

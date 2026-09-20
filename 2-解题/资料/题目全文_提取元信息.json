@@ -1,0 +1,47 @@
+{
+  "source_pdf": "D:\\CodexProject\\3-高教社杯数模竞赛\\1-赛题\\CUMCM2026Problems\\A题\\A题.pdf",
+  "page_count": 4,
+  "pdf_metadata": {
+    "/Author": "沈继红",
+    "/Creator": "Microsoft® Office Word 2007",
+    "/CreationDate": "D:20260909050217",
+    "/ModDate": "D:20260909050217"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 595.32,
+      "height_pt": 841.92,
+      "chars": 858,
+      "rotation": 0
+    },
+    {
+      "page": 2,
+      "width_pt": 595.32,
+      "height_pt": 841.92,
+      "chars": 824,
+      "rotation": 0
+    },
+    {
+      "page": 3,
+      "width_pt": 595.32,
+      "height_pt": 841.92,
+      "chars": 981,
+      "rotation": 0
+    },
+    {
+      "page": 4,
+      "width_pt": 595.32,
+      "height_pt": 841.92,
+      "chars": 528,
+      "rotation": 0
+    }
+  ],
+  "outputs": {
+    "main": "D:\\CodexProject\\3-高教社杯数模竞赛\\2-解题\\资料\\题目全文.txt",
+    "layout": "D:\\CodexProject\\3-高教社杯数模竞赛\\2-解题\\资料\\题目全文_布局版.txt"
+  },
+  "layout_extraction_ok": true,
+  "layout_error": null,
+  "total_chars_main": 3260
+}
